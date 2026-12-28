@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
+<div class="navbar">
+  <div class="logo">MAD OVER FITNESS</div>
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#story">Our Story</a>
+  </div>
+</div>
+
+<section class="hero" id="home">
+  <p class="small-heading">STRENGTH • DISCIPLINE • FITNESS</p>
+
+  <h1>
+    WELCOME TO
+    <span>MAD OVER FITNESS</span>
+  </h1>
+
+  <p class="tagline">
+    Your Fitness. Your Journey. Your Transformation.
+  </p>
+
+  <a href="#about" class="welcome-btn">
+    EXPLORE OUR GYM
+  </a>
+</section>
+
+<section class="about" id="about">
+  <h2>MORE THAN JUST A GYM</h2>
+
+  <p>
+    Mad Over Fitness is not just a gym; it is a place
+    where you learn to use and respect fitness equipment,
+    develop a passion for fitness, and build discipline
+    through consistency and dedication.
+  </p>
+</section>
+
+<section class="about" id="story">
+  <h2>OUR STORY</h2>
+
+  <p>
+    Mad Over Fitness was founded by
+    <strong>Mr. Prashant Pradhan</strong>.
+    The first-ever branch was established in
+    Kalimpong, followed by branches in Sikkim
+    and, eventually, Siliguri.
+  </p>
+
+  <br>
+
+  <p>
+    Alongside his work at ANZ, Mr. Pradhan
+    continues to lead and grow Mad Over Fitness.
+    He is the son of the late Madhu Pradhan
+    and the late Govind Pradhan.
+  </p>
+</section>
+
+<!-- OUR BRANCHES SECTION -->
+
+<section class="branches" id="branches">
+
+  <p class="branch-subtitle">FIND YOUR FITNESS HOME</p>
+
+
+<!-- OUR BRANCHES -->
+
+<section class="branches" id="branches">
+
+  <p class="branch-subtitle">FIND YOUR FITNESS HOME</p>
+  <h2>OUR BRANCHES</h2>
+
+  <div class="branch-container">
+
+    <button class="branch-card" onclick="openBranch('Kalimpong')">
+      <div class="branch-number">01</div>
+      <h3>KALIMPONG</h3>
+      <p>MAD OVER FITNESS</p>
+      <span>CLICK TO EXPLORE →</span>
+    </button>
+
+    <button class="branch-card" onclick="openBranch('Siliguri')">
+      <div class="branch-number">02</div>
+      <h3>SILIGURI</h3>
+      <p>MAD OVER FITNESS</p>
+      <span>CLICK TO EXPLORE →</span>
+    </button>
+
+    <button class="branch-card" onclick="openBranch('Sikkim')">
+      <div class="branch-number">03</div>
+      <h3>SIKKIM</h3>
+      <p>MAD OVER FITNESS</p>
+      <span>CLICK TO EXPLORE →</span>
+    </button>
+
+  </div>
+</section>
+
+
+<!-- FULL SCREEN BRANCH PAGE -->
+
+<div id="branch-page">
+
+  <button class="back-button" onclick="closeBranch()">
+    ← BACK TO BRANCHES
+  </button>
+
+  <div class="branch-hero">
+    <p class="branch-subtitle">WELCOME TO MAD OVER FITNESS</p>
+    <h1 id="branch-title">KALIMPONG</h1>
+    <p id="branch-founded"></p>
+    <p>YOUR FITNESS JOURNEY STARTS HERE.</p>
+  </div>
+
+  <div class="branch-details">
+
+    <section class="branch-topic">
+      <h2>ABOUT OUR BRANCH</h2>
+      <p id="branch-about"></p>
+    </section>
+
+    <section class="branch-topic">
+      <h2>BENEFITS OF FITNESS</h2>
+      <div id="branch-benefits" class="benefit-grid"></div>
+    </section>
+
+    <section class="branch-topic">
+      <h2>TRAINING & EQUIPMENT</h2>
+      <div id="branch-equipment" class="equipment-grid"></div>
+      <p class="more-equipment">AND MUCH MORE!</p>
+    </section>
+
+    <section class="branch-topic">
+      <h2>PHOTO GALLERY</h2>
+      <p class="section-intro">Take a look inside our gym.</p>
+      <div id="branch-gallery" class="gallery-grid"></div>
+    </section>
+
+    <section class="branch-topic">
+      <h2>MEET OUR TRAINERS</h2>
+      <p class="section-intro">Meet the people who support your fitness journey.</p>
+      <div id="branch-trainers" class="trainer-grid"></div>
+    </section>
+
+    <section class="branch-topic">
+      <h2>LOCATION & CONTACT</h2>
+      <div id="branch-contact" class="contact-details"></div>
+    </section>
+
+  </div>
+</div>
